@@ -1,0 +1,7 @@
+# No PyPI packages are required. This project uses the Python standard library only.
+#
+# Termux system packages (from F-Droid Termux, NOT the Google Play version):
+#   pkg update && pkg upgrade
+#   pkg install python termux-api termux-tools
+# Also install the "Termux:API" Android app from the same F-Droid repository,
+# and grant it Location permission on Android 10+ so SSID queries can work.
