@@ -305,3 +305,5 @@ C:\Users\<用户名>\AppData\Local\Programs\HAUT_AutoLogin
 ## 授權
 
 本專案的原創源碼與文件以 **PolyForm Noncommercial License 1.0.0** 提供，**僅限非商業用途、禁止商用**；允許在許可範圍內用於個人學習、研究、修改與非商業分享，再分發時請保留原有聲明。如需商業授權，請另行取得書面許可。全文見 [LICENSE](LICENSE)。本軟體按「現狀」提供，不附任何明示或默示擔保；使用者應自行遵守所在校園網的使用規範。
+
+致謝、Python／Tcl(Tk)／Windows DPAPI 等平台與可選工具的來源連結見 **[ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md)**。
